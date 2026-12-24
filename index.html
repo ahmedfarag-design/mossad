@@ -43,9 +43,10 @@ body{margin:0;background:radial-gradient(120% 80% at 50% 0%,#1b3026 0%,#0b1512 6
 .boot-wait{display:none}
 #boot-splash{position:fixed;inset:0;z-index:120;display:grid;place-items:center;background:radial-gradient(120% 90% at 50% 20%,#1e3329 0%,#0f1d18 55%,#0a1410 100%);animation:splashOut .5s ease 1.15s forwards}
 .splash-mark{text-align:center;color:#faf5eb}
-.splash-ar{display:block;font-family:'Amiri','Times New Roman',serif;font-size:46px;font-weight:700;line-height:1.15;animation:splashIn .7s cubic-bezier(.22,.61,.36,1) both}
-.splash-en{display:block;margin-top:12px;font-size:9px;letter-spacing:.34em;color:#e2c08a;animation:splashIn .7s cubic-bezier(.22,.61,.36,1) .1s both}
-.splash-line{display:block;width:56px;height:1px;margin:18px auto 0;background:linear-gradient(90deg,transparent,#b98a46,transparent);animation:splashIn .8s ease .18s both}
+.splash-ar{display:block;font-family:'Amiri','Times New Roman',serif;font-size:58px;font-weight:700;line-height:1.2;color:#faf5eb}
+.splash-en{display:block;margin-top:12px;font-size:9.5px;letter-spacing:.34em;color:#e2c08a}
+.splash-line{display:block;width:64px;height:1px;margin:20px auto 0;background:linear-gradient(90deg,transparent,#b98a46,transparent);animation:splashLine .6s ease .1s both}
+@keyframes splashLine{from{opacity:0;transform:scaleX(.2)}}
 @keyframes splashIn{from{opacity:0;transform:translateY(8px)}}
 @keyframes splashOut{to{opacity:0;visibility:hidden}}
 html.boot-route .boot-home{display:none}
