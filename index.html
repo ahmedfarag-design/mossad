@@ -7,6 +7,12 @@
 <title>حلواني مسعد — حلاوة المولد طول السنة</title>
 <meta name="description" content="حلواني مسعد، كوم حمادة — شرقي بالكيلو وحلاوة مولد وتورتات بالطلب. اختار اليوم والساعة والطلب يوصل للمحل مكتوب.">
 <link rel="preload" as="image" href="assets/hero-1200-EHJK57DM.webp" fetchpriority="high">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="مسعد">
+<meta name="mobile-web-app-capable" content="yes">
 <style>
 :root{--ink:#16241e;--ink-2:#45564d;--ink-3:#7d8b83;--cream:#faf5eb;--cream-2:#f1e8d8;--dark:#0f1d18;--gold:#b98a46;--gold-l:#e2c08a;--gold-deep:#8a6531;--line:rgba(22,36,30,.12);--display:'Amiri','Times New Roman',serif;--text:'IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',sans-serif}
 *{box-sizing:border-box}
@@ -57,7 +63,7 @@ html.boot-route .boot-wait{display:block}
 .boot-skel{margin:14px 16px 0;height:210px;border-radius:16px;background:linear-gradient(100deg,rgba(250,245,235,.06) 20%,rgba(250,245,235,.14) 40%,rgba(250,245,235,.06) 60%);background-size:220% 100%;animation:bootSweep 1.4s linear infinite;border:1px solid rgba(226,192,138,.18)}
 @keyframes bootSweep{to{background-position:-220% 0}}
 </style>
-<link rel="stylesheet" href="bundle-QZPFY4YY.css">
+<link rel="stylesheet" href="bundle-J4MX6ZVJ.css">
 </head>
 <body>
 <div id="boot-splash" aria-hidden="true"><div class="splash-mark"><span class="splash-ar">مسعد</span><span class="splash-en">MOSSAD PATISSERIE</span><span class="splash-line"></span></div></div><div id="root"><div class="screen boot-home">
@@ -94,5 +100,12 @@ setTimeout(function(){if(!document.documentElement.hasAttribute('data-app-ready'
 </script>
 <script>document.documentElement.classList.add('boot');var h=location.hash;if((h&&h!=='#/'&&h!=='#')||location.search.indexOf('r=')>-1)document.documentElement.classList.add('boot-route');var k=h.indexOf('track')>-1?'#/track':h.indexOf('menu')>-1?'#/menu':h.indexOf('order')>-1?'#/order':'#/';var a=document.querySelectorAll('.tabbar a');if(document.documentElement.classList.contains('boot-route'))for(var i=0;i<a.length;i++)if(a[i].getAttribute('href')===k)a[i].setAttribute('aria-current','page');else a[i].removeAttribute('aria-current');</script>
 <script src="bundle-NDZWBT4Z.js" defer onerror="window.__bootFail&&window.__bootFail()"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js', { scope: './' }).catch(function () {});
+  });
+}
+</script>
 </body>
 </html>
