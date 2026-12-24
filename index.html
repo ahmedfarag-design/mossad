@@ -15,6 +15,7 @@
 <link rel="icon" href="icon-192.png">
 <link rel="icon" href="icon-192.png">
 <link rel="icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="مسعد">
@@ -202,6 +203,28 @@ html.boot-route .boot-wait{display:block}
 .copy-row b{font-size:12.5px;color:var(--ink-2);-webkit-user-select:all;user-select:all}
 .receipt .rc-row b.num,.receipt .rc-foot b{-webkit-user-select:all;user-select:all}
 </style>
+<style>
+/* order history + copy row */
+.hlist{margin:18px 16px 0}
+.hlist-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 2px 8px}
+.hlist-head h2{margin:0;font-family:var(--text);font-size:13.5px;font-weight:700;color:var(--ink)}
+.hlist-head span{font-size:11px;color:var(--ink-3)}
+.hlist ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.hlist li{margin:0;padding:0}
+.hrow{width:100%;display:block;text-align:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px;font-family:inherit;cursor:pointer}
+.hrow.is-current{border-color:rgba(185,138,70,.6);box-shadow:inset 0 0 0 1px rgba(185,138,70,.25)}
+.hrow-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.hrow-top b{font-size:14px;color:var(--ink);-webkit-user-select:all;user-select:all}
+.hrow-top em{font-style:normal;font-size:10.5px;color:var(--ink-3);text-align:end}
+.hrow-items{display:block;margin-top:5px;font-size:12px;line-height:1.7;color:var(--ink-2)}
+.hrow-foot{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:7px}
+.hrow-foot i{font-style:normal;font-size:10.5px;color:var(--ink-3)}
+.hrow-foot u{text-decoration:none;font-size:11px;color:var(--gold-deep);font-weight:600}
+.copy-row{margin:14px 16px 0}
+.copy-row .btn{gap:8px}
+.copy-row b{font-size:12.5px;color:var(--ink-2);-webkit-user-select:all;user-select:all}
+.receipt .rc-row b.num,.receipt .rc-foot b{-webkit-user-select:all;user-select:all}
+</style>
 </head>
 <body>
 <div id="boot-splash" aria-hidden="true"><div class="splash-mark"><span class="splash-ar">مسعد</span><span class="splash-en">MOSSAD PATISSERIE</span><span class="splash-line"></span></div></div><div id="root"><div class="screen boot-home">
@@ -237,7 +260,7 @@ window.__bootFail=function(){try{if(sessionStorage.getItem('bootRetry'))return;s
 setTimeout(function(){if(!document.documentElement.hasAttribute('data-app-ready'))window.__bootFail();},4500);
 </script>
 <script>document.documentElement.classList.add('boot');var h=location.hash;if((h&&h!=='#/'&&h!=='#')||location.search.indexOf('r=')>-1)document.documentElement.classList.add('boot-route');var k=h.indexOf('track')>-1?'#/track':h.indexOf('menu')>-1?'#/menu':h.indexOf('order')>-1?'#/order':'#/';var a=document.querySelectorAll('.tabbar a');if(document.documentElement.classList.contains('boot-route'))for(var i=0;i<a.length;i++)if(a[i].getAttribute('href')===k)a[i].setAttribute('aria-current','page');else a[i].removeAttribute('aria-current');</script>
-<script src="bundle-F5092BFE.js" defer onerror="window.__bootFail&&window.__bootFail()"></script>
+<script src="bundle-CC976295.js" defer onerror="window.__bootFail&&window.__bootFail()"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function () {
