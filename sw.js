@@ -1,7 +1,7 @@
 /* حلواني مسعد — service worker
    versioned cache; navigation is network-first so a new deploy is picked up on the
    next open, assets are cache-first because their names carry a content hash. */
-const CACHE = 'mossad-v2';
+const CACHE = 'mossad-v3';
 const INDEX = new URL('index.html', self.registration.scope).href;
 
 self.addEventListener('install', () => {
